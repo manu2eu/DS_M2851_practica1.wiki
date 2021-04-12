@@ -1,7 +1,21 @@
+Descripción de los ficheros:
+-	Carpeta csv/, contiene:
+o	Data.csv. Fichero con la información que descarga el código Python de web scraping.
+o	citiesAvailable.csv. Fichero extra con listado de ciudades de España
+-	Carpeta pdf_respuestas/, contiene:
+o	Imagen gráfico resultante ”Precipitaciones” (JPEG y PNG)
+o	Imagen gráfico resultante ”Temperaturas” (JPEG y PNG)
+o	Imagen gráfico resultante ”Velocidad del viento” (JPEG y PNG)
+o	Respuestas.rmd. Documento con las respuestas a las preguntas de la prácitca, con formato rmd.
+o	Respuestas.pdf. Documento con las respuestas a las preguntas de la prácitca, con formato pdf.
+-	Web-scraping.py. Documento formato py, con el código Python de la práctica.
+-	README.md. Fichero rmd con pequeño resumen sobre el trabajo en general. También contiene el código DOI.
+
+
 Práctica 1: Web scraping
 Autores:
-Manuel Ed. Escobar Ubreva
-Elena Cantón García
+-Manuel Ed. Escobar Ubreva
+-Elena Cantón García
 Asignatura:
 Tipología y ciclo de vida de los datos.
 Link Github:
